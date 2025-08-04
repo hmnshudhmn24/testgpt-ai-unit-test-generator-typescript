@@ -85,6 +85,3 @@ Generates a `example.test.ts` file with Jest test cases.
 
 Coming soon. Will allow inline generation and preview of test suggestions.
 
-## 📜 License
-
-MIT License
